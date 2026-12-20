@@ -15,6 +15,7 @@ My research interests lie in **embodied intelligence**, particularly **world mod
 
 <h1 id="news">🔥 News</h1>
 
+- *2026.12*: 🎉 [From Parts to Sim](https://yinoqifu00.github.io/parts-to-sim/) was accepted to **ICLR 2027**.
 - *2026.07*: 🎉 [MegaParts](https://expmaster.github.io/megaparts_webpage/) was accepted to **SIGGRAPH Asia 2026**.
 - *2026.06*: 🎓 Graduated from Tongji University.
 
@@ -72,17 +73,19 @@ https://github.com/yinoqifu00/yinoqifu00.github.io/blob/main/_pages/about.md
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">Coming Soon</div>
-      <img src="{{ '/images/from-parts-to-sim.png' | relative_url }}" alt="From Parts to Sim: bottom-up generation of simulation-ready 3D assets" width="100%" loading="lazy">
+      <div class="badge">ICLR 2027</div>
+      <a href="https://yinoqifu00.github.io/parts-to-sim/" aria-label="From Parts to Sim project website">
+        <img src="{{ '/images/from-parts-to-sim.png' | relative_url }}" alt="From Parts to Sim: bottom-up generation of simulation-ready 3D assets" width="100%" loading="lazy">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
 
-**From Parts to Sim: Bottom-up Autoregressive Generation of Sim-Ready 3D Assets**
+[**From Parts to Sim: Bottom-up Autoregressive Generation of Sim-Ready 3D Assets**](https://yinoqifu00.github.io/parts-to-sim/)
 
 Xinyu Lian<sup>*</sup>, Jian Mao<sup>*</sup>, Wanshui Gan<sup>*</sup>, **Jinghao Yan**, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu
 
-Code coming soon.
+[**Project**](https://yinoqifu00.github.io/parts-to-sim/) / Paper (coming soon) / Code (coming soon)
 
 Generates simulation-ready 3D assets from individual parts through a bottom-up approach to autoregressive modeling.
 
