@@ -26,6 +26,28 @@ My research interests lie in **embodied intelligence**, particularly **world mod
   <div class="paper-box-image">
     <div>
       <div class="badge">Preprint</div>
+      <a href="https://ganwanshui.github.io/Spatial-Coding-First-Exam/" aria-label="Spatial Coding First Exam project website">
+        <img src="{{ '/images/spatial-coding-first-exam.png' | relative_url }}" alt="Spatial Coding First Exam: evaluating native spatial coding of VLMs in metric space" width="100%" loading="lazy">
+      </a>
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+[**Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space**](https://ganwanshui.github.io/Spatial-Coding-First-Exam/)
+
+Wanshui Gan<sup>*</sup>, **Jinghao Yan**<sup>*</sup>, Kaixu Chen<sup>*</sup>, Xinyu Lian<sup>*</sup>, Qiao Yu<sup>*</sup>, Junjie Liu, Jinlong Jiang, Yingxiang Xu, Xueyuan Wei, Yixuan Yang, Xudong Xu, Peizhou Cao, Tao Lu, Linna Yin, Zhaoyang Lyu, Tianfan Xue, Bin Zhao, Chunhua Shen, Weinan Zhang
+
+[**Project**](https://ganwanshui.github.io/Spatial-Coding-First-Exam/) / [arXiv](https://arxiv.org/abs/2612.39846) / [Paper](https://arxiv.org/pdf/2612.39846) / [Code](https://github.com/GANWANSHUI/Spatial-Coding-First-Exam) / [Dataset](https://drive.google.com/drive/folders/1MGjYLJ2O5zMn9bbh4WlFNugTtOCVM_9s?usp=sharing) / [BibTeX](https://arxiv.org/bibtex/2612.39846)
+
+Benchmarks native spatial coding of vision-language models in metric space by reconstructing real-world driving, indoor, and tabletop scenes as executable 3D programs, validated with Sim2Sim2Sim and Real2Sim2Real robotic tasks.
+
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">Preprint</div>
       <a href="https://code-as-room.github.io/" aria-label="Code-as-Room project website">
         <img src="{{ '/images/codeasroom.png' | relative_url }}" alt="Code-as-Room: generating interactive 3D rooms from top-down view images" width="100%" loading="lazy">
       </a>
@@ -85,7 +107,7 @@ https://github.com/yinoqifu00/yinoqifu00.github.io/blob/main/_pages/about.md
 
 Xinyu Lian<sup>*</sup>, Jian Mao<sup>*</sup>, Wanshui Gan<sup>*</sup>, **Jinghao Yan**, Kaixu Chen, Manwen Liao, Weipeng Zhong, Qiao Yu, Yunsong Zhou, Jiafei Cao, Chunhua Shen, Guang Chen, Bo Dai, Zhaoyang Lyu
 
-[**Project**](https://yinoqifu00.github.io/parts-to-sim/) / Paper (coming soon) / Code (coming soon)
+[**Project**](https://yinoqifu00.github.io/parts-to-sim/) / [arXiv](https://arxiv.org/abs/2612.39800) / [Paper](https://arxiv.org/pdf/2612.39800) / [BibTeX](https://arxiv.org/bibtex/2612.39800)
 
 Generates simulation-ready 3D assets from individual parts through a bottom-up approach to autoregressive modeling.
 
